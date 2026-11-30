@@ -8,6 +8,10 @@ sites:
     url: https://www.physio-vd.ch
   - name: acu-vd.ch
     url: https://www.acu-vd.ch
+  - name: loqal.ch
+    url: https://loqal.ch
+  - name: plausible
+    url: https://plausible.needbrainz.com
 assignees:
   - yhaefliger
 status-website:
