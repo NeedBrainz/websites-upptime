@@ -36,6 +36,40 @@ sites:
     url: https://sa.needbrainz.com
   - name: sol
     url: https://sol.needbrainz.com
+  - name: pi
+    url: https://pi.needbrainz.com
+  - name: jf
+    url: https://jf.needbrainz.com
+  - name: rss
+    url: https://rss.needbrainz.com
+  - name: load
+    url: https://load.needbrainz.com
+  - name: cast
+    url: https://cast.needbrainz.com
+  - name: memos
+    url: https://memos.needbrainz.com
+  - name: books
+    url: https://books.needbrainz.com
+    expectedStatusCodes:
+      - 401
+  - name: pass
+    url: https://pass.needbrainz.com
+  - name: app.sa
+    url: https://app.sa.needbrainz.com
+  - name: bs
+    url: https://bs.needbrainz.com
+  - name: sano
+    url: https://sano.needbrainz.com
+    expectedStatusCodes:
+      - 403
+  - name: jour
+    url: https://jour.needbrainz.com
+  - name: muni-dev
+    url: https://muni-dev.needbrainz.com
+  - name: muni-dash
+    url: https://muni-dash.needbrainz.com
+  - name: sb
+    url: https://sb.needbrainz.com
 assignees:
   - yhaefliger
 status-website:
