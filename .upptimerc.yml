@@ -12,6 +12,30 @@ sites:
     url: https://www.acu-vd.ch
   - name: plausible
     url: https://plausible.needbrainz.com
+  - name: affine
+    url: https://affine.needbrainz.com
+  - name: bl
+    url: https://bl.needbrainz.com
+  - name: dt
+    url: https://dt.needbrainz.com
+  - name: l3
+    url: https://l3.needbrainz.com
+  - name: mime
+    url: https://mime.needbrainz.com
+  - name: muni
+    url: https://muni.needbrainz.com
+  - name: numis
+    url: https://numis.needbrainz.com
+  - name: p
+    url: https://p.needbrainz.com
+  - name: pp
+    url: https://pp.needbrainz.com
+  - name: relive
+    url: https://relive.needbrainz.com
+  - name: sa
+    url: https://sa.needbrainz.com
+  - name: sol
+    url: https://sol.needbrainz.com
 assignees:
   - yhaefliger
 status-website:
